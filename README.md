@@ -1,5 +1,10 @@
 # Firewall_Kit 🔥🛡️
 
+![License](https://img.shields.io/badge/license-MIT-green)
+![Bash](https://img.shields.io/badge/Bash-script-121011?logo=gnubash&logoColor=white)
+![ufw](https://img.shields.io/badge/Linux-ufw-A80030?logo=linux&logoColor=white)
+![Version](https://img.shields.io/badge/version-1.0.0-blue)
+
 **Firewall_Kit** es un gestor de firewall para Linux basado en **ufw**, escrito en **Bash**, que permite **configurar, administrar y asegurar** el firewall del sistema desde un **menú interactivo** o desde la **línea de comandos** (apto para scripts y automatización).
 
 Está pensado para **administradores de sistemas** y servidores Linux gestionados por SSH, donde un error en el firewall puede dejarte sin acceso. Por eso cada cambio arriesgado se valida, se respalda y se puede revertir automáticamente.
@@ -215,3 +220,9 @@ Los tests usan versiones falsas de `ufw`, `sshd`, `systemctl` y `ss` (`tests/fak
 ```
 
 Consulta el historial de cambios en [CHANGELOG.md](CHANGELOG.md).
+
+---
+
+## Licencia
+
+Distribuido bajo licencia [MIT](LICENSE). © 2026 Miguel Ángel Roldán de Haro ([Mayky23](https://github.com/Mayky23)).
