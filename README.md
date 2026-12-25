@@ -3,7 +3,7 @@
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Bash](https://img.shields.io/badge/Bash-script-121011?logo=gnubash&logoColor=white)
 ![ufw](https://img.shields.io/badge/Linux-ufw-A80030?logo=linux&logoColor=white)
-![Version](https://img.shields.io/badge/version-1.0.0-blue)
+![Version](https://img.shields.io/badge/version-2.0-blue)
 
 **Firewall_Kit** es un gestor de firewall para Linux basado en **ufw**, escrito en **Bash**, que permite **configurar, administrar y asegurar** el firewall del sistema desde un **menú interactivo** o desde la **línea de comandos** (apto para scripts y automatización).
 
